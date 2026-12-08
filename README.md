@@ -1,8 +1,7 @@
-🎨 Frontend Developer with 3+ years of experience building scalable web applications using TypeScript and technologies like React, Next.js and Angular.
+Hello! I'm a software developer with 4 years of experience building web products in TypeScript: React and Next.js, Angular, and templating on a private TypeScript framework. Backend side projects in Express and NestJS.
 
-🌱 I care about writing clean, maintainable code while creating accessible and high-performance interfaces.
+I'm now working full time on AI Engineering, learning it on a real product instead of exercises. I'm building the AI assistant of a group-plans app I'm developing, end to end: a hand-written agent loop, tools and MCP, evals, and the production backend underneath (API, database, deploys, costs).
 
-<!---
-amloria/amloria is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I write about every step here: what I built, what broke, and what I learned. No hype, just the real work.
+
+Outside the code, you'll find me kitesurfing.
